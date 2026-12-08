@@ -21,7 +21,7 @@ jobs:
       # npm stage needs npm 11.15.0 or later: every Node 24 from 24.18.0 bundles one, Node 22 bundles
       # npm 10. No registry-url: it only pointed npm at a token, and without it a failed OIDC exchange
       # stops npm stage publish with ENEEDAUTH instead of sending "${NODE_AUTH_TOKEN}" as a token.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       - run: npm ci
